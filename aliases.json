@@ -1,0 +1,90 @@
+{
+ "agent": {
+  "path": "azure/ai + machine learning/038470523-icon-service-Foundry-Agent-Service.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "model": {
+  "path": "azure/ai + machine learning/038470614-icon-service-Foundry-Models.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "foundry": {
+  "path": "azure/ai + machine learning/035746832-icon-service-AI-Foundry.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "fns": {
+  "path": "azure/compute/10029-icon-service-Function-Apps.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "search": {
+  "path": "azure/general/10834-icon-service-Search.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "safety": {
+  "path": "azure/ai + machine learning/03390-icon-service-Content-Safety.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "language": {
+  "path": "azure/ai + machine learning/02876-icon-service-Language.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "translator": {
+  "path": "azure/ai + machine learning/00800-icon-service-Translator-Text.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "speech": {
+  "path": "azure/ai + machine learning/00797-icon-service-Speech-Services.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "vision": {
+  "path": "azure/ai + machine learning/00792-icon-service-Computer-Vision.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "docint": {
+  "path": "azure/ai + machine learning/00819-icon-service-Form-Recognizers.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "aoai": {
+  "path": "azure/ai + machine learning/03438-icon-service-Azure-OpenAI.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "cosmos": {
+  "path": "azure/databases/10121-icon-service-Azure-Cosmos-DB.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "keyvault": {
+  "path": "azure/security/10245-icon-service-Key-Vaults.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "firewall": {
+  "path": "azure/networking/10084-icon-service-Firewalls.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "appinsights": {
+  "path": "azure/devops/00012-icon-service-Application-Insights.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "storage": {
+  "path": "azure/storage/10086-icon-service-Storage-Accounts.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "apim": {
+  "path": "azure/devops/10042-icon-service-API-Management-Services.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "user": {
+  "path": "azure/identity/10230-icon-service-Users.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "monitor": {
+  "path": "azure/management + governance/00001-icon-service-Monitor.svg",
+  "note": "Azure Public Service Icons V25"
+ },
+ "notionnext-logo": {
+  "path": "notionnext/notionnext-logo.svg",
+  "note": "NotionNext brand logo"
+ },
+ "notionnext-favicon": {
+  "path": "notionnext/favicon.svg",
+  "note": "NotionNext favicon"
+ }
+}
