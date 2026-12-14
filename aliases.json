@@ -110,5 +110,9 @@
  "sharepoint": {
   "path": "office/sharepoint_48x1.svg",
   "note": "Microsoft SharePoint product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "github": {
+  "path": "github/github-mark.svg",
+  "note": "GitHub mark (copied from NotionNext public/images/starter/github-mark.svg, 2026-12-14)"
  }
 }

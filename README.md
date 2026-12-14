@@ -14,6 +14,7 @@
 | `icons/learn-ai-services/` | 9 个来自 Microsoft Learn / Azure AI Services 页面引用资源的 SVG |
 | `icons/notionnext/` | NotionNext 的 Logo 和 favicon 等品牌资源 |
 | `icons/office/` | Microsoft 365 应用图标（Teams、Word、Excel、PowerPoint、Outlook、SharePoint），48×48 SVG |
+| `icons/github/` | GitHub 标识（github-mark.svg） |
 | `terms/` | 随图标包提供的 Microsoft 使用条款与常见问题 PDF |
 | `catalog.json` | 图标目录索引，共 730 条记录，包含相对路径、分类和服务名 |
 | `aliases.json` | 常用短名到 SVG 文件的映射，供本地绘图脚本使用 |
@@ -45,6 +46,12 @@
 - 下载日期：2026-12-14
 - 文件：`icons/office/` 下的 `teams`、`word`、`excel`、`powerpoint`、`outlook`、`sharepoint`（`_48x1.svg`），别名见 `aliases.json`
 - 商标与图标版权归 Microsoft 所有，使用须遵守上文“版权与使用边界”中的 Microsoft 条款；不得裁剪、变形，不得用于暗示认可
+
+### GitHub 标识
+
+- 来源：NotionNext 项目 `public/images/starter/github-mark.svg`（GitHub 官方标识的 SVG 形式），复制时间 2026-12-14
+- 文件：`icons/github/github-mark.svg`，别名 `github`
+- GitHub 标识的使用须遵守 GitHub 的 logo 使用指南；不要用于暗示与 GitHub 的合作或认可
 
 ### NotionNext 品牌资源
 

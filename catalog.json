@@ -3678,5 +3678,10 @@
   "path": "office/sharepoint_48x1.svg",
   "category": "office",
   "service": "Microsoft SharePoint"
+ },
+ {
+  "path": "github/github-mark.svg",
+  "category": "github",
+  "service": "GitHub"
  }
 ]
