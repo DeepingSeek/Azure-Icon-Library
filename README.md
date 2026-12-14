@@ -13,6 +13,7 @@
 | `icons/azure/` | 从 Microsoft Azure Public Service Icons V25 解压出的 721 个 SVG，按官方分类存放 |
 | `icons/learn-ai-services/` | 9 个来自 Microsoft Learn / Azure AI Services 页面引用资源的 SVG |
 | `icons/notionnext/` | NotionNext 的 Logo 和 favicon 等品牌资源 |
+| `icons/office/` | Microsoft 365 应用图标（Teams、Word、Excel、PowerPoint、Outlook、SharePoint），48×48 SVG |
 | `terms/` | 随图标包提供的 Microsoft 使用条款与常见问题 PDF |
 | `catalog.json` | 图标目录索引，共 730 条记录，包含相对路径、分类和服务名 |
 | `aliases.json` | 常用短名到 SVG 文件的映射，供本地绘图脚本使用 |
@@ -38,11 +39,32 @@
 
 这些图标与 V25 压缩包中的对应资源可能来自同一体系，但并未逐个确认版本一致性；保存时保持独立目录，以便使用时能区分来源。
 
+### Microsoft 365 应用图标
+
+- 来源：Microsoft Fluent / Microsoft 365 品牌图标 CDN，文件名形如 `<应用>_48x1.svg`，资源版本 `fabric-cdn-prod_20251008.001`
+- 下载日期：2026-12-14
+- 文件：`icons/office/` 下的 `teams`、`word`、`excel`、`powerpoint`、`outlook`、`sharepoint`（`_48x1.svg`），别名见 `aliases.json`
+- 商标与图标版权归 Microsoft 所有，使用须遵守上文“版权与使用边界”中的 Microsoft 条款；不得裁剪、变形，不得用于暗示认可
+
 ### NotionNext 品牌资源
 
 `icons/notionnext/` 中的资源来自本机已有的 NotionNext 项目，复制自其 `public/` 目录。
 
 NotionNext 的名称、Logo 和品牌资源及相关权利归其相应权利人所有。本仓库仅保存原始风格的品牌文件，便于个人教程和技术演示使用，不表示任何隶属关系、认可或授权。
+
+### 模型发布方标识（第三方图标包，仅外链，未入库）
+
+模型目录页（[Azure AI Foundry 模型目录](https://ai.azure.com/catalog/models)）中的发布方标识以内嵌数据形式存在，没有可外链的图片地址，因此没有保存到本库。文档中实际引用的是第三方图标包 `@lobehub/icons-static-svg`，经 unpkg 分发：
+
+- 平台：unpkg，包名 `@lobehub/icons-static-svg`，版本为 `latest`（会随发布变化）
+- 官方仓库：[lobehub/lobe-icons](https://github.com/lobehub/lobe-icons)（LobeHub 组织，核对日期 2026-12-10）
+- 图标目录：[icons/](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/)（unpkg 目录列表，核对日期 2026-12-10，返回 `200`）
+- 地址格式：`https://unpkg.com/@lobehub/icons-static-svg@latest/icons/<名称>.svg`
+- 已使用的文件：`openai.svg`、`anthropic.svg`、`mistral.svg`、`moonshot.svg`、`deepseek-color.svg`、`xai.svg`、`microsoft-color.svg`、`azureai-color.svg`（Microsoft AI）、`fal-color.svg`
+- 核对日期：2026-12-10，以上地址均返回 `200` 且类型为 `image/svg+xml`
+- 这些标识的商标归各发布方所有，图标包并非发布方官方发布，使用前需自行确认授权。
+
+需要新的发布方标识时，先到这个图标包的 `icons/` 目录查找，再回到文档中核对地址；不要从模型目录页的内嵌数据中取图。
 
 ## 版权与使用边界
 

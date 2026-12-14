@@ -86,5 +86,29 @@
  "notionnext-favicon": {
   "path": "notionnext/favicon.svg",
   "note": "NotionNext favicon"
+ },
+ "teams": {
+  "path": "office/teams_48x1.svg",
+  "note": "Microsoft Teams product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "word": {
+  "path": "office/word_48x1.svg",
+  "note": "Microsoft Word product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "excel": {
+  "path": "office/excel_48x1.svg",
+  "note": "Microsoft Excel product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "powerpoint": {
+  "path": "office/powerpoint_48x1.svg",
+  "note": "Microsoft PowerPoint product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "outlook": {
+  "path": "office/outlook_48x1.svg",
+  "note": "Microsoft Outlook product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
+ },
+ "sharepoint": {
+  "path": "office/sharepoint_48x1.svg",
+  "note": "Microsoft SharePoint product icon (Microsoft 365 brand icons, fabric CDN 20251008.001)"
  }
 }

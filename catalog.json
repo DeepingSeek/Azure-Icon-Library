@@ -3648,5 +3648,35 @@
   "path": "learn-ai-services/search.svg",
   "category": "learn-ai-services",
   "service": "Azure AI Search"
+ },
+ {
+  "path": "office/teams_48x1.svg",
+  "category": "office",
+  "service": "Microsoft Teams"
+ },
+ {
+  "path": "office/word_48x1.svg",
+  "category": "office",
+  "service": "Microsoft Word"
+ },
+ {
+  "path": "office/excel_48x1.svg",
+  "category": "office",
+  "service": "Microsoft Excel"
+ },
+ {
+  "path": "office/powerpoint_48x1.svg",
+  "category": "office",
+  "service": "Microsoft PowerPoint"
+ },
+ {
+  "path": "office/outlook_48x1.svg",
+  "category": "office",
+  "service": "Microsoft Outlook"
+ },
+ {
+  "path": "office/sharepoint_48x1.svg",
+  "category": "office",
+  "service": "Microsoft SharePoint"
  }
 ]
